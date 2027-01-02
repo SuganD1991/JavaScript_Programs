@@ -13,3 +13,9 @@ do{
     console.log("Value of k: " + k);
     k++;
 } while(k<10);
+
+console.log("========");
+
+for(let l=5;l>0;l--){
+    console.log("value of l: " + l);
+}
